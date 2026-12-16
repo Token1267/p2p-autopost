@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Telethon session files
+*.session
+*.session-journal
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling & OS files
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+logs/
